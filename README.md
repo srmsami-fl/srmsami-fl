@@ -1,3 +1,6 @@
+<img width="960" height="384" alt="MD SAMI MIA Social Media Management" src="https://github.com/user-attachments/assets/a7c5294e-9f0e-4898-94db-c5afcd33a007" />
+
+
 <img src="https://ibb.co.com/jvwXT292" alt="MD-SAMI-MIA-Social-Media-Management" border="0" />
 <h6 align="center">Professional Web Designer, Developer & WordPress Expert | Helping Businesses and Creators Build Stunning, Functional Websites</h3>
 
