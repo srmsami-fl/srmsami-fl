@@ -114,3 +114,23 @@ Let's eliminate your digital conversion blocks and multiply your retention metri
     <img src="https://academy.yoast.com/badge/4484/1991343/2e0af1db6f277cd3c931a26dcc8675f0/1/" width="200" alt="Yoast SEO for WordPress Certificate"/>
   </a>
 </p>
+
+---
+
+<h3 align="center">A passionate frontend developer from India</h3>
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=srmsami-fl&label=Profile%20views&color=0e75b6&style=flat" alt="srmsami-fl" /> </p>
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=srmsami-fl" alt="srmsami-fl" /></a> </p>
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=srmsami-fl&show_icons=true&locale=en&layout=compact" alt="srmsami-fl" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=srmsami-fl&show_icons=true&locale=en" alt="srmsami-fl" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=srmsami-fl&" alt="srmsami-fl" /></p>
+
+
