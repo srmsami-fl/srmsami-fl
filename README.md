@@ -2,7 +2,7 @@
 <h6 align="center">Professional Web Designer, Developer & WordPress Expert | Helping Businesses and Creators Build Stunning, Functional Websites</h3>
 
 # Hi there! I'm Sami Welcome to my Github profile 👋
-### Elite Digital Marketer | Full-Stack Brand Growth Engineer | AI Automation & SaaS Architect...........
+### Elite Digital Marketer | Full-Stack Brand Growth Engineer | AI Automation & SaaS Architect..........
 
   <p align="left">
   <a href="https://srmsamifl.vercel.app" target="Medium Orchid">
