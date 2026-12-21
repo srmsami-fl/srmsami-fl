@@ -1,7 +1,7 @@
 <img width="960" height="384" alt="MD SAMI MIA Social Media Management" src="https://github.com/user-attachments/assets/a7c5294e-9f0e-4898-94db-c5afcd33a007" />
 <h6 align="center">Professional Web Designer, Developer & WordPress Expert | Helping Businesses and Creators Build Stunning, Functional Websites</h3>
 
-# Hi there! I'm Sami Welcome to my Github profile 👋 123456789-12345
+# Hi there! I'm Sami Welcome to my Github profile 👋 123456789-1234
 ### Elite Digital Marketer | Full-Stack Brand Growth Engineer | AI Automation & SaaS Architect 
 
   <p align="left">
